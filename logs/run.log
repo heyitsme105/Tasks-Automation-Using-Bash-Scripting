@@ -1,0 +1,10 @@
+[2026-12-17 12:49:53] [INFO] Running setup
+[2026-12-17 12:49:53] [INFO] Creating structure in: ./output/demo
+[2026-12-17 12:49:53] [INFO] Created README.txt
+[2026-12-17 12:49:53] [INFO] Structure created successfully
+[2026-12-17 12:49:53] [INFO] Running health check
+[2026-12-17 12:49:54] [WARN] Health check warnings
+[2026-12-17 12:49:54] [INFO] All tasks completed
+[2026-12-17 12:55:30] [INFO] Creating structure in: ./output/demo2
+[2026-12-17 12:55:30] [INFO] Created README.txt
+[2026-12-17 12:55:30] [INFO] Structure created successfully
